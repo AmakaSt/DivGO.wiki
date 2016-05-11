@@ -4,7 +4,7 @@ Div GO is a framework html5 development of video games 2D and 3D based on the la
 ## Code examples
 Hello World example:
 
-```python
+```javascript
 PROGRAM Hello World;
 PRIVATE 
 	text = "hello";
@@ -24,7 +24,7 @@ END
 
 Basic example of creating processes:
 
-```python
+```javascript
 PROGRAM BasicProcess;
 BEGIN
 	set_mode(m640x400); //screen resolution
